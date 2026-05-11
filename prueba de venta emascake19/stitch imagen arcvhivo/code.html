@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Emascake | Pastelería Creativa &amp; Arte en Chantilly</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed": "#ffdadc",
+                      "on-tertiary-container": "#504f4b",
+                      "on-surface-variant": "#504444",
+                      "secondary-fixed": "#ffdea5",
+                      "on-primary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "surface-dim": "#dbdad9",
+                      "surface-container-high": "#e9e8e7",
+                      "surface-bright": "#fbf9f8",
+                      "tertiary-fixed-dim": "#c9c6c1",
+                      "outline": "#827474",
+                      "inverse-surface": "#303030",
+                      "on-tertiary-fixed-variant": "#484743",
+                      "surface-tint": "#7c5357",
+                      "tertiary": "#605e5b",
+                      "inverse-on-surface": "#f2f0f0",
+                      "surface-container-highest": "#e4e2e2",
+                      "on-background": "#1b1c1c",
+                      "inverse-primary": "#eeb9bd",
+                      "on-tertiary": "#ffffff",
+                      "background": "#fbf9f8",
+                      "tertiary-container": "#c4c1bc",
+                      "surface-variant": "#e4e2e2",
+                      "secondary-fixed-dim": "#e9c176",
+                      "surface-container": "#efeded",
+                      "on-surface": "#1b1c1c",
+                      "primary-fixed-dim": "#eeb9bd",
+                      "on-primary-fixed-variant": "#623c40",
+                      "tertiary-fixed": "#e6e2dd",
+                      "error": "#ba1a1a",
+                      "surface-container-low": "#f5f3f3",
+                      "primary-container": "#e8b4b8",
+                      "on-primary-container": "#6b4448",
+                      "surface": "#fbf9f8",
+                      "outline-variant": "#d4c2c3",
+                      "on-secondary-fixed-variant": "#5d4201",
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed": "#261900",
+                      "on-tertiary-fixed": "#1c1c19",
+                      "secondary-container": "#fed488",
+                      "on-secondary-container": "#785a1a",
+                      "on-primary-fixed": "#301216",
+                      "surface-container-lowest": "#ffffff",
+                      "primary": "#7c5357",
+                      "secondary": "#775a19",
+                      "on-error": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "margin-desktop": "64px",
+                      "section-gap": "80px",
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "container-max-width": "1200px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "headline-lg": ["Playfair Display"],
+                      "headline-md": ["Playfair Display"],
+                      "headline-xl": ["Playfair Display"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "headline-lg-mobile": ["Playfair Display"],
+                      "label-md": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(251, 249, 248, 0.95), rgba(251, 249, 248, 0.6), transparent);
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-auto-rows: 200px;
+            gap: 24px;
+        }
+        .masonry-item-tall { grid-row: span 2; }
+        .masonry-item-wide { grid-column: span 2; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/90 backdrop-blur-md dark:bg-surface-dim/90 bg-surface-container-lowest dark:bg-surface-container shadow-[0_2px_15px_-3px_rgba(232,180,184,0.1)]">
+<nav class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-desktop py-4">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed italic cursor-pointer active:scale-95 transition-transform">
+                Emascake
+            </div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-label-md uppercase tracking-wider text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-secondary-fixed-dim transition-all duration-500" href="#">Portfolio</a>
+<a class="font-body-md text-label-md uppercase tracking-wider text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-secondary-fixed-dim transition-all duration-500" href="#">Courses</a>
+<a class="font-body-md text-label-md uppercase tracking-wider text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-secondary-fixed-dim transition-all duration-500" href="#">Shop</a>
+<a class="font-body-md text-label-md uppercase tracking-wider text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-secondary-fixed-dim transition-all duration-500" href="#">Contact</a>
+</div>
+<button class="bg-secondary-fixed-dim text-on-secondary-fixed px-6 py-2 rounded-full font-label-md uppercase tracking-wider hover:bg-secondary-container transition-all cursor-pointer active:scale-95">
+                Custom Order
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury Chantilly Cake" class="w-full h-full object-cover object-center" data-alt="A magnificent four-tier custom wedding cake decorated with intricate white chantilly cream swirls and delicate handmade sugar flowers. The cake is set against a soft, sun-drenched minimalist bakery studio with a cream and blush pink color palette. The lighting is bright and ethereal, highlighting the professional artisanal craftsmanship and the smooth texture of the cream. The overall mood is sophisticated, romantic, and high-end." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtLIM5noQWuw8bLxLgix3PQ7CLx-TMC6ZMRWYe1Tc3tIdhsKDacQv68DGNrr93I_IWV69H-ND33U_NTZctNnq_Kx6ukifIvSBZrfw4oueoUI50SnjhN8BXaiQM0Dw03d1uQBewiBqBi73zRv5D6eO9rFTcvPNy-uUTeOq4fFQwEKaRXPUrPvR-TCmTWHWOpzjheSTVC6ct8zYGD9E3XHgtzjs2_9cFmB5imsHQrTaOI8mLWBqBsBOnRYIaZ4QyxDL8hcQ4rAMfhKVa"/>
+</div>
+<div class="absolute inset-0 z-10 hero-gradient"></div>
+<div class="relative z-20 max-w-[1200px] mx-auto px-margin-desktop w-full">
+<div class="max-w-2xl">
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-4">
+                        Pastelería Creativa &amp; Arte en Chantilly
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                        Cakes personalizados para tus momentos más especiales en Orlando, FL.<br/>
+<span class="italic opacity-80 text-body-md">Bespoke cakes for your most special milestones in Orlando.</span>
+</p>
+<div class="flex gap-4">
+<button class="bg-primary px-8 py-4 rounded-full text-on-primary font-label-md uppercase tracking-widest hover:bg-on-primary-container transition-all shadow-md active:scale-95">
+                            Cotizar mi Cake
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Technique Section -->
+<section class="py-section-gap max-w-[1200px] mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Gabriela at work" class="w-full h-full object-cover" data-alt="A close-up high-resolution shot of an artisanal pastry chef's hands delicately piping white chantilly cream onto a pastel pink cake. The lighting is warm and soft, accentuating the silky texture of the cream and the gold-dusted details of the cake. The scene is captured in a minimalist, light-filled kitchen with marble countertops, evoking a sense of professional mastery and creative passion. The aesthetic is clean, warm, and inviting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWFLAGPVfAdnlJ0urKT5M_Q_Vs8vdZAuE7gNuSAmrU96tcLiO4f2kgEWbQrMy76cc5ddp5_eqlXHCR0bBZP7yJe0s6Cu1pHWZjfTrtQVHS7z7nkWMq1fL2mjT8qfCn1VDLisgnqS_XpsbQ3es5DJqY8feXuGJC8KtxPbv1FBbo4qx868tMfTPiOAcJEYtZvebOv-ypooq3nRixWzDddrVDXwq8FniRaH7OFKJnWjTvYS1c0w6suDdTsTGrHYFElM-U7fmV-HvApEB5"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-surface-container-lowest p-8 rounded-lg shadow-lg hidden lg:block border border-primary-container/20">
+<p class="font-headline-md italic text-primary">"Maestra-Amiga"</p>
+<p class="font-body-md text-on-surface-variant max-w-[200px]">Enseñando el arte de la repostería con amor.</p>
+</div>
+</div>
+<div>
+<span class="font-label-md text-primary tracking-widest uppercase mb-4 block">Nuestra Esencia</span>
+<h2 class="font-headline-lg text-headline-xl mb-6">El Arte de la Chantilly Cream</h2>
+<p class="font-body-lg text-on-surface-variant mb-6">
+                        Más que simples pasteles, creamos memorias comestibles. Mi técnica de Chantilly combina la suavidad perfecta con la resistencia ideal para diseños arquitectónicos. 
+                    </p>
+<p class="font-body-md text-on-surface-variant mb-8 italic">
+                        "En Emascake, cada pedido es una historia. Mi misión como tu 'Maestra-Amiga' es no solo entregarte un pastel soñado, sino también compartir los secretos de este arte que tanto amo." — Gabriela
+                    </p>
+<button class="flex items-center gap-2 font-label-md text-primary hover:text-secondary transition-colors group">
+                        Conoce mi historia 
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="max-w-[1200px] mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-xl mb-4">Nuestros Servicios</h2>
+<p class="font-body-lg text-on-surface-variant italic">Creaciones personalizadas, educación y herramientas para reposteros.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service Card 1 -->
+<div class="bg-surface p-unit rounded-xl shadow-sm hover:shadow-md transition-shadow group">
+<div class="aspect-square overflow-hidden rounded-lg mb-6">
+<img alt="Custom Cakes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A collection of three beautifully tiered custom cakes for different occasions like weddings and baby showers. Each cake features intricate chantilly cream textures and is styled in a bright, modern bakery showroom. The color palette is composed of soft pastels, creams, and subtle gold accents. The lighting is professional and high-key, creating an atmosphere of luxury milestone celebrations and artisanal excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKXHal7nbo65yLZ52v3lHEoxI_3Cj8L1V8z8SIFkW7jq7kef1_GzAHO_-fTs9yuNxIoIb45xG8jp8Io7K9CnHI1P9lPuWnow3BUczUDErSzWxF01NOvmiOWl5X5WUmysg6fa0LgOJvfdpQ-79a-p3XTPWG7jA5m9NMPxum73dmZ5BbarA2nom3wRyROcR15E5OKIVvc6MNMaJGq2yctd0JwE0mQH75jm35S-nMwTReqFXGNymkdG0ev5_XYqGOj0OkaVtb8bwT_C72"/>
+</div>
+<div class="px-4 pb-6 text-center">
+<h3 class="font-headline-md mb-2">Custom Cakes</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Diseños exclusivos para bodas, quinceañeras y eventos.</p>
+<a class="text-label-md text-primary uppercase border-b border-primary-container pb-1 hover:text-secondary hover:border-secondary transition-colors" href="#">Ver Galería</a>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface p-unit rounded-xl shadow-sm hover:shadow-md transition-shadow group">
+<div class="aspect-square overflow-hidden rounded-lg mb-6">
+<img alt="Cursos" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A high-end online cooking class setup featuring a tablet displaying a pastry video, professional baking tools, and fresh ingredients on a white marble surface. The environment is a clean, minimalist kitchen with warm natural lighting. The aesthetic is educational, professional, and sophisticated, using a palette of creams and soft woods. It conveys a welcoming learning experience for aspiring pastry chefs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIyVeXOLLjipjnWvFE26H9b3GuRJt3SMLHP7q2WuvR-6srhlCFoxE32AeSV5R6D68ex5SL1ol1Ym1kE762alsFaYKu-20lgH2Tej9ARxumt5muUuRImWg41hX8DzCMPew1Jz4CbOwGr4QtSNc0H7C2Kvw-akJ-rrw9dUPah-JS1i7NQk4ZL8_gxZ_ZXGtnxAwFndp61bbOxwg-7fYL341n_gNd5K91569o21IOT7f7Zv8Nd9WyB5o2yilbQZso5bcZq12JniPoSFOv"/>
+</div>
+<div class="px-4 pb-6 text-center">
+<h3 class="font-headline-md mb-2">Cursos de Repostería</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Aprende mi técnica de Chantilly Online o Presencial.</p>
+<a class="text-label-md text-primary uppercase border-b border-primary-container pb-1 hover:text-secondary hover:border-secondary transition-colors" href="#">Inscribirme</a>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface p-unit rounded-xl shadow-sm hover:shadow-md transition-shadow group">
+<div class="aspect-square overflow-hidden rounded-lg mb-6">
+<img alt="Amazon Favs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An aesthetically pleasing flat-lay of gold and rose gold professional baking utensils, including a whisk, spatula, and piping tips, arranged on a light cream linen surface. The composition is minimalist and elegant, reflecting high-quality tools for artisans. The lighting is soft and uniform, emphasizing the metallic textures and the refined, feminine brand identity of a premium pastry atelier." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOQrczAkuh_M6pJraLJCdeI9zEK3wAybyBQjeg5m4Xwy6psM6t2wkgSBWXVmuJF-g2201NmHAsACjyU9ea6qXmuRFGIouP9Kk6-PaJXtXD8Ygverhpu0bk8zJ8Lp4ziBUu87ZgKvKIiUtapOzzNkKjC_LKveEGT-O790onZjSWS5xZNNETWJmYMJ8NSP5mPqU0zHejDExAjhfD3Y_IpCefD8AHhGz8_zk3k29puunxfvYzJ1AIIuntiRYi-Z1uRr16XLmDXSjRezpt"/>
+</div>
+<div class="px-4 pb-6 text-center">
+<h3 class="font-headline-md mb-2">Mis Favoritos Amazon</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Las herramientas que uso para lograr resultados profesionales.</p>
+<a class="text-label-md text-primary uppercase border-b border-primary-container pb-1 hover:text-secondary hover:border-secondary transition-colors" href="#">Comprar Herramientas</a>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<div class="inline-block bg-surface-container border border-outline-variant/30 px-6 py-3 rounded-lg max-w-lg">
+<p class="text-label-md text-on-surface-variant italic">
+                            "Como asociada de Amazon, gano comisión por compras calificadas."
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-gap">
+<div class="max-w-[1200px] mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+<div>
+<span class="font-label-md text-primary tracking-widest uppercase mb-4 block">Portafolio</span>
+<h2 class="font-headline-lg text-headline-xl">Arte en Cada Detalle</h2>
+</div>
+<div class="flex gap-4">
+<button class="bg-surface-container px-6 py-2 rounded-full text-label-md hover:bg-primary-container transition-colors">Baby Shower</button>
+<button class="bg-surface-container px-6 py-2 rounded-full text-label-md hover:bg-primary-container transition-colors">Wedding</button>
+<button class="bg-surface-container px-6 py-2 rounded-full text-label-md hover:bg-primary-container transition-colors">Quinceañera</button>
+</div>
+</div>
+<div class="masonry-grid">
+<div class="masonry-item-tall rounded-xl overflow-hidden shadow-sm">
+<img alt="Pink Birthday Cake" class="w-full h-full object-cover" data-alt="A stunning tall birthday cake with soft pink ombré chantilly cream and delicate pearls. The cake is displayed in a bright, minimalist setting with gold accents and soft floral decorations. The lighting is high-key and professional, showcasing the smooth, artisanal texture of the cream. The overall aesthetic is elegant, feminine, and celebratory, fitting for a luxury event in Orlando." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI756Mdv-VqMkBn-5154UyuR7DYOV19kAVLJiPnZQcXXpte6k0rzFCiFovYp22VFinBW4dW6TKc0YxbOHfR6u7Av24E-Rr3vUlUbiMdEf5rG1bA8R6yOxEgMneaOM-m2fK985Z95eWcEC_MlUWBT95rwcJlQ7mSoskrPF6FOAFoavLQbxv6JVhCt9EaBX3ZmCEIrapiV_I_WrHMLHbMQVfQoM-7pppdJKQO01k7OkVeiEZ_pyS38KZ9-u_Nwd9XoPy_yfpSv-hG4JT"/>
+</div>
+<div class="rounded-xl overflow-hidden shadow-sm">
+<img alt="Floral Details" class="w-full h-full object-cover" data-alt="Close-up detail of edible sugar flowers and gold leaf accents on a white textured chantilly cake. The lighting is warm and directional, emphasizing the delicate petals and shimmering gold. The style is sophisticated and artistic, capturing the meticulous craftsmanship of a professional pastry chef. The colors are soft creams, golds, and muted blush tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACshM4vmpgTO3aBBvRt92EIEiiEB0_cy1YMvjpQO5XnPNZNqm2P4geZZAJZm8VQlAXGxFJfqA9xV67oGfZM-v3cIgl0heN7twbXJIxhijkBU4WgFes8esLqJcH8F9TA6MArObngj_WRPi1Mj5Hpi8SiGresS7fFYNpi1muFKAd6J_H9gxlOkQ02JYsEjNFtQSI9Xgd-H0oDc-m404ikmy8jf-MBysU4-B-Y1CJDgqloSQZR9q_fPL1aX_uRVJxfPMTfO3s1f-BxT1a"/>
+</div>
+<div class="masonry-item-wide rounded-xl overflow-hidden shadow-sm">
+<img alt="Wedding Cake" class="w-full h-full object-cover" data-alt="A grand three-tier white wedding cake standing elegantly on a gold cake stand. The cake is decorated with cascading fresh roses and minimal chantilly cream piping. The background is a blurred, luxury venue with warm ambient lighting. The atmosphere is romantic, timeless, and high-end, representing the premium services provided by Emascake for special life milestones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKR9dXWQaaB2ZJ5NhCpQZ-mMeSUjy6a1LlYBxIFpkkxL5msPQX2fX09X-lkYZbRb0pu0bBcLIc3sCIs6VuArM0CuCnlNo1bCIYGhH2UCQpsKKyi5X5SD808-f5Civ5w94j2IPQbhm0SBDN8XN27XxEY7UODxaPKAuowSpPqBF7binfSJUIFLU_lnofPlUrFupO1IQszRB997IbMyQ4clpPzB3Zs01nIsL3oXPimEagLMTi_PYS8t_BVtJARCn79AmUamcaFwPMLEZk"/>
+</div>
+<div class="rounded-xl overflow-hidden shadow-sm">
+<img alt="Baby Shower Cake" class="w-full h-full object-cover" data-alt="A whimsical and soft blue baby shower cake with custom teddy bear toppers and delicate clouds made of chantilly cream. The background is a bright, airy space with balloons and celebratory decorations in a soft, sun-drenched palette. The design is modern, playful, and crafted with professional precision, evoking a sense of joy and warmth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcQ69kVTHrUsD52LYFiHfGhKuaIXVksfO7D8CAL7l-DTLxo_aBDZ5NTGSA1NHNUOdARlXWRgl6KvEGRmte1ADRJgZgoYZKN3LeFvLeStnDmn9Ro0cBHU3hkCe7VElumbdmrgs-YKGHmdMzAoWtAZj_K6h0cLVsl4bJtXxoKR7w4SBhppfjRO3JAg0T0wGC-y-kuoTO_0VIIHqG-JFbLqO4gCy-iQ3sMB9HzFD7-E7P7ZP8RxR8j8nLgVTUTehQcTDlGojCxOcBExWZ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-primary-fixed py-section-gap">
+<div class="max-w-[1200px] mx-auto px-margin-desktop">
+<div class="text-center mb-12">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-weight="fill">format_quote</span>
+<h2 class="font-headline-lg text-headline-xl">Lo que dicen mis clientes</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-surface p-12 rounded-2xl shadow-sm border border-primary-container/30">
+<p class="font-body-lg italic mb-6">"El pastel para el bautizo de mi hija no solo era hermoso, ¡era delicioso! Gabriela es una verdadera artista y te hace sentir como si te conociera de siempre."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center text-primary font-bold">ML</div>
+<div>
+<p class="font-label-md">María López</p>
+<p class="text-sm text-on-surface-variant">Orlando, FL</p>
+</div>
+</div>
+</div>
+<div class="bg-surface p-12 rounded-2xl shadow-sm border border-primary-container/30">
+<p class="font-body-lg italic mb-6">"Tomé el curso online de Chantilly y cambió totalmente mi negocio. Gabriela explica con una paciencia increíble, es la mejor Maestra-Amiga."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center text-primary font-bold">CP</div>
+<div>
+<p class="font-label-md">Carla Perez</p>
+<p class="text-sm text-on-surface-variant">Estudiante Online</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact/Booking Section -->
+<section class="py-section-gap max-w-[1200px] mx-auto px-margin-desktop">
+<div class="bg-surface rounded-3xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+<div class="p-12 md:p-16">
+<h2 class="font-headline-lg text-headline-xl mb-6">Hagamos realidad tu pastel soñado</h2>
+<p class="font-body-md text-on-surface-variant mb-8">
+                        Completa el formulario para recibir una cotización personalizada o contáctame directamente por WhatsApp.
+                    </p>
+<form class="space-y-4">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<input class="w-full bg-surface-container-low border border-outline-variant/50 rounded-lg p-4 focus:ring-primary focus:border-primary" placeholder="Nombre completo" type="text"/>
+<input class="w-full bg-surface-container-low border border-outline-variant/50 rounded-lg p-4 focus:ring-primary focus:border-primary" placeholder="Correo electrónico" type="email"/>
+</div>
+<select class="w-full bg-surface-container-low border border-outline-variant/50 rounded-lg p-4 focus:ring-primary focus:border-primary">
+<option>Tipo de Evento</option>
+<option>Boda</option>
+<option>Quinceañera</option>
+<option>Baby Shower</option>
+<option>Cumpleaños / Otro</option>
+</select>
+<textarea class="w-full bg-surface-container-low border border-outline-variant/50 rounded-lg p-4 focus:ring-primary focus:border-primary" placeholder="Cuéntame tu idea (Fecha, porciones, estilo...)" rows="4"></textarea>
+<button class="w-full bg-primary py-4 rounded-full text-on-primary font-label-md uppercase tracking-widest hover:bg-on-primary-container transition-all active:scale-95 shadow-md">
+                            Enviar Solicitud
+                        </button>
+</form>
+<div class="mt-8 pt-8 border-t border-outline-variant/20 flex flex-col items-center">
+<p class="font-label-md mb-4 uppercase text-on-surface-variant">O escríbenos directamente</p>
+<a class="flex items-center gap-3 bg-[#25D366] text-white px-8 py-3 rounded-full hover:shadow-lg transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined">chat</span>
+                            WhatsApp Gabriela
+                        </a>
+</div>
+</div>
+<div class="relative min-h-[400px] hidden md:block">
+<img alt="Baker at Studio" class="w-full h-full object-cover" data-alt="A cinematic, warm-toned image of an artisanal bakery studio interior. A professional wooden pastry table is dusted with flour and decorated with fresh flowers and finished cakes. The lighting is soft and golden, coming from a large window. The atmosphere is inviting and creatively inspiring, reflecting the premium boutique experience offered by Emascake in Orlando." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmXDkEokcHrhaPozSO-LuXoKNzIY3SQ1wUtckocGzIne9Yohq2wrzLp1oTHJ7AftrWn1gEbwewhTjdjn9haUz1lJ_O0ihQayidUyQUtkXp6jiScQK9spotfhj_8_noI-Nn6tCfcFKmaHa1yWKLSqnCWTacTg27aTsPwEMJ6T2X_Dwll1TI2eYY-o5_zSnvE0HM9kd4fa13KJn-KQV-C1TjEMq6Wc2fSXW91y1kfhX0KYmzRJ8OH-JWLf0vUIzEDBBeO5_s8flhpALw"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest w-full py-section-gap border-t border-outline-variant/30 dark:border-outline/20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-[1200px] mx-auto px-margin-desktop">
+<div class="flex flex-col items-center md:items-start">
+<div class="font-headline-md text-headline-md text-secondary dark:text-secondary-fixed mb-4">Emascake</div>
+<p class="font-body-md text-on-tertiary-container dark:text-on-tertiary-fixed-variant text-center md:text-left mb-6">
+                    Arte en Chantilly &amp; Pastelería Creativa en el corazón de Orlando, Florida.
+                </p>
+</div>
+<div class="flex flex-col items-center md:items-start gap-4">
+<h4 class="font-label-md uppercase tracking-wider text-primary">Navegación</h4>
+<div class="flex flex-col gap-2 items-center md:items-start">
+<a class="font-body-md text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors underline-offset-4 hover:underline" href="#">Instagram</a>
+<a class="font-body-md text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors underline-offset-4 hover:underline" href="#">Pinterest</a>
+<a class="font-body-md text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors underline-offset-4 hover:underline" href="#">WhatsApp</a>
+<a class="font-body-md text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors underline-offset-4 hover:underline" href="#">Legal Disclaimer</a>
+</div>
+</div>
+<div class="flex flex-col items-center md:items-start">
+<h4 class="font-label-md uppercase tracking-wider text-primary mb-4">Newsletter</h4>
+<p class="font-body-md text-on-tertiary-container dark:text-on-tertiary-fixed-variant text-center md:text-left mb-4">
+                    Recibe tips de repostería y avisos sobre nuevos cursos.
+                </p>
+<div class="flex w-full">
+<input class="bg-surface-container border-none rounded-l-lg p-3 w-full focus:ring-1 focus:ring-primary" placeholder="Email" type="email"/>
+<button class="bg-primary text-white p-3 rounded-r-lg hover:bg-on-primary-container transition-colors">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center px-margin-desktop">
+<p class="font-body-md text-body-md text-on-tertiary-container/60">
+                © 2024 Emascake Artisanal Bakery. All rights reserved. | Site Bilíngue
+            </p>
+</div>
+</footer>
+</body></html>
